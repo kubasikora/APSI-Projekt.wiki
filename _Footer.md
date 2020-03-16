@@ -1,0 +1,1 @@
+© 2020 Architektura i Projektowanie Systemów Informacyjnych
