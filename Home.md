@@ -18,5 +18,5 @@ Linki do historyjek:
 ### Podział pracy
 Zespół podzieliliśmy na dwa podzespoły:
 
-- zespół frontendowy (J.Kłos, R. Wojtaś, J.Sikora) 
-- zespół backendowy (K.Bednarski, M.Kuchenbecker, P.Żakieta)
+- zespół frontendowy (J.Kłos, R. Wojtaś, J.Sikora) - odpowiedzialny za część frontendową w angularze
+- zespół backendowy (K.Bednarski, M.Kuchenbecker, P.Żakieta) - odpowiedzialny za część backedową w django
