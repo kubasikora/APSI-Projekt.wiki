@@ -13,4 +13,6 @@ Jako **korzystający**, potrzebuję **....**, aby **..........**
 
 4. Jako **korzystający**, potrzebuję **możliwości zapisywania stałych zestawów list**, aby **nie tworzyć kilka razy tej samej listy**.
 
+5. Jako **korzystający**, potrzebuję **dodać maksymalną kwotę jaką mogę wydać na zakupy**, aby **nie wydać więcej niż mam**.
+
 5. Jako **korzystający**, potrzebuję **możliwości ustalania priorytetu zlecenia**, aby **móc mieć szybko zrealizowane ważne zlecenie**.    
