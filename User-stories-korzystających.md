@@ -34,3 +34,5 @@ Jako **korzystający**, potrzebuję **....**, aby **..........**
 14. Jako **korzystający**, potrzebuję **łatwego i przejrzystego interfejsu**, aby **intuicyjnie poruszać się po aplikacji**
 
 15. Jako **korzystający**, potrzebuję **możliwości dodawania kategorii zakupów**, aby **wolontariusze wiedzieli gdzie mają pójść zrobić zakupy**
+
+16. Jako **korzystający**, potrzebuję **możliwości definiowania sposobu płatności**, aby **wolontariusze wiedzieli jak mogę im zapłacić za zakupy**
