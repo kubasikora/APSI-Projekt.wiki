@@ -8,3 +8,5 @@ Jako **korzystający**, potrzebuję **....**, aby **..........**
 1. Jako **korzystający**, potrzebuję **możliwości dodawania listy zakupów**, aby **jakiś wolontariusz mógł ją znaleźć i zrobić za mnie zakupy**.  
 
 2. Jako **korzystający**, potrzebuję **możliwości dodawania przedziału czasu kiedy mogę odebrać zakupy**, aby **jakiś wolontariusz mógł mi przynieść coś wtedy kiedy jestem w domu**.  
+
+3. Jako **korzystający**, potrzebuję **możliwości dodawania informacji o tym jak chcę zapłacić**, aby **móc zapłacić wolontariuszowi za przyniesione zakupy**.  
