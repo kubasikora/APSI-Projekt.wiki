@@ -10,3 +10,7 @@ Jako **korzystający**, potrzebuję **....**, aby **..........**
 2. Jako **korzystający**, potrzebuję **możliwości dodawania przedziału czasu kiedy mogę odebrać zakupy**, aby **jakiś wolontariusz mógł mi przynieść coś wtedy kiedy jestem w domu**.  
 
 3. Jako **korzystający**, potrzebuję **możliwości dodawania informacji o tym jak chcę zapłacić**, aby **móc zapłacić wolontariuszowi za przyniesione zakupy**.  
+
+4. Jako **korzystający**, potrzebuję **możliwości zapisywania stałych zestawów list**, aby **nie tworzyć kilka razy tej samej listy**.
+
+5. Jako **korzystający**, potrzebuję **możliwości ustalania priorytetu zlecenia**, aby **móc mieć szybko zrealizowane ważne zlecenie**.    
