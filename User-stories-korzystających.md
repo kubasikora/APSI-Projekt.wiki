@@ -21,4 +21,6 @@ Jako **korzystający**, potrzebuję **....**, aby **..........**
 
 8. Jako **korzystający**, potrzebuję **możliwości zgłoszenia wolontariusza**, aby **przestrzec innych potrzebujących przed podejrzanym wolontariuszem**
 
-9. 7. Jako **korzystający**, potrzebuję **możliwości podejrzenia pomagających mi wolontariuszy**, aby **móc skontaktować się z poprzednimi wolontariuszami**
+9. Jako **korzystający**, potrzebuję **możliwości podejrzenia pomagających mi wolontariuszy**, aby **móc skontaktować się z poprzednimi wolontariuszami**
+
+10. Jako **korzystający**, potrzebuję **możliwości oznaczania wolontariuszy jako ulubionych**, aby **częściej korzystać z ich usług**
