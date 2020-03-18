@@ -24,3 +24,5 @@ Jako **korzystający**, potrzebuję **....**, aby **..........**
 9. Jako **korzystający**, potrzebuję **możliwości podejrzenia pomagających mi wolontariuszy**, aby **móc skontaktować się z poprzednimi wolontariuszami**
 
 10. Jako **korzystający**, potrzebuję **możliwości oznaczania wolontariuszy jako ulubionych**, aby **częściej korzystać z ich usług**
+
+11. Jako **korzystający**, potrzebuję **możliwości zaznaczenia swojej lokalizacji na mapie**, aby **pokazać wolontariuszom gdzie jestem**
