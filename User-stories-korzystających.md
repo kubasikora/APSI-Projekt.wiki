@@ -20,3 +20,5 @@ Jako **korzystający**, potrzebuję **....**, aby **..........**
 7. Jako **korzystający**, potrzebuję **możliwości zgrubnej oceny wolontariusza**, aby **polecać innym wolontariuszy**
 
 8. Jako **korzystający**, potrzebuję **możliwości zgłoszenia wolontariusza**, aby **przestrzec innych potrzebujących przed podejrzanym wolontariuszem**
+
+9. 7. Jako **korzystający**, potrzebuję **możliwości podejrzenia pomagających mi wolontariuszy**, aby **móc skontaktować się z poprzednimi wolontariuszami**
