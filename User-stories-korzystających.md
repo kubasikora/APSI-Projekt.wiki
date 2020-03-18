@@ -15,4 +15,8 @@ Jako **korzystający**, potrzebuję **....**, aby **..........**
 
 5. Jako **korzystający**, potrzebuję **dodać maksymalną kwotę jaką mogę wydać na zakupy**, aby **nie wydać więcej niż mam**.
 
-5. Jako **korzystający**, potrzebuję **możliwości ustalania priorytetu zlecenia**, aby **móc mieć szybko zrealizowane ważne zlecenie**.    
+6. Jako **korzystający**, potrzebuję **możliwości ustalania priorytetu zlecenia**, aby **móc mieć szybko zrealizowane ważne zlecenie**.    
+
+7. Jako **korzystający**, potrzebuję **możliwości zgrubnej oceny wolontariusza**, aby **polecać innym wolontariuszy**
+
+8. Jako **korzystający**, potrzebuję **możliwości zgłoszenia wolontariusza**, aby **przestrzec innych potrzebujących przed podejrzanym wolontariuszem**
