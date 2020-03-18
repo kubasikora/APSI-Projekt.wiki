@@ -25,4 +25,10 @@ Jako **korzystający**, potrzebuję **....**, aby **..........**
 
 10. Jako **korzystający**, potrzebuję **możliwości oznaczania wolontariuszy jako ulubionych**, aby **częściej korzystać z ich usług**
 
-11. Jako **korzystający**, potrzebuję **możliwości zaznaczenia swojej lokalizacji na mapie**, aby **pokazać wolontariuszom gdzie jestem**
+11. Jako **korzystający**, potrzebuję **możliwości zaznaczenia swojej lokalizacji na mapie**, aby **pokazać wolontariuszom gdzie mają dostarczyć zakupy**
+
+12. Jako **korzystający**, potrzebuję **możliwości sprawdzenia paragonu**, aby **zobaczyć czy nie jestem oszukiwany**
+
+13. Jako **korzystający**, potrzebuję **możliwości definiowania stałych zleceń**, aby **otrzymywać zakupy co jakiś czas**
+
+14. Jako **korzystający**, potrzebuję **łatwego i przejrzystego interfejsu**, aby **intuicyjnie poruszać się po aplikacji**
