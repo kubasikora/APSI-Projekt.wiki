@@ -13,3 +13,5 @@ Jako **wolontariusz**, potrzebuję **....**, aby **..........**
 4. Jako **wolontariusz**, potrzebuję **mieć możliwość dodawania paragonów**, aby **potrzebujący nie czuli się oszukani**. 
 
 5. Jako **wolontariusz**, potrzebuję **mieć możliwość filtrowania po odległości**, aby **znaleźć osobę blisko mnie której mogę zrobić zakupy**. 
+
+6. Jako **wolontariusz**, potrzebuję **mieć możliwość filtrowania po typach zakupów**, aby **znaleźć osobę która potrzebuje czegoś ze sklepu do którego i tak idę**. 
