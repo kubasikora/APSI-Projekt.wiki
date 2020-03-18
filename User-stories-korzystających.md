@@ -32,3 +32,5 @@ Jako **korzystający**, potrzebuję **....**, aby **..........**
 13. Jako **korzystający**, potrzebuję **możliwości definiowania stałych zleceń**, aby **otrzymywać zakupy co jakiś czas**
 
 14. Jako **korzystający**, potrzebuję **łatwego i przejrzystego interfejsu**, aby **intuicyjnie poruszać się po aplikacji**
+
+15. Jako **korzystający**, potrzebuję **możliwości dodawania kategorii zakupów**, aby **wolontariusze wiedzieli gdzie mają pójść zrobić zakupy**
