@@ -11,7 +11,7 @@ Wolontariusze to osoby które chcą pomóc i są w stanie zrobić zakupy osobie 
 
 ### User stories
 Linki do historyjek:
-
+- [User stories ogólnych użytkowników aplikacji](https://github.com/kubasikora/APSI-Projekt/wiki/User-stories-u%C5%BCytkownik%C3%B3w-aplikacji)
 - [User stories wolontariuszy](https://github.com/kubasikora/APSI-Projekt/wiki/User-stories-wolontariuszy)
 - [User stories korzystających](https://github.com/kubasikora/APSI-Projekt/wiki/User-stories-korzystaj%C4%85cych)
 
